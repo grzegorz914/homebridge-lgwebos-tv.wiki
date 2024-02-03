@@ -9,13 +9,13 @@ Welcome to the homebridge-lgwebos-tv wiki!
 ## Troubleshooting
 * If for some reason the device is not displayed in HomeKit app try this procedure:
    * Using Config UI:
-    * Go to Homebridge Settings >> Reset Options >> Disconnect Bridge/Camera/TV/External Accessories.
-    * Remove the AVR child bridge and the accessory, restart homebridge and try to add it again.
-  * Alternative method:
-    * Go to `./homebridge/persist` macOS or `/var/lib/homebridge/persist` for RPI.
-    * Remove `AccessoryInfo.xxx` file which contain Your device data: `{"displayName":"LG TV"}`.
-    * Next remove `IdentifierCashe.xxx` file with same name as `AccessoryInfo.xxx`.
-    * Restart Homebridge and try add it to the HomeKit app again.
+     * Go to Homebridge Settings >> Reset Options >> Disconnect Bridge/Camera/TV/External Accessories.
+     * Remove the AVR child bridge and the accessory, restart homebridge and try to add it again.
+   * Alternative method:
+     * Go to `./homebridge/persist` macOS or `/var/lib/homebridge/persist` for RPI.
+     * Remove `AccessoryInfo.xxx` file which contain Your device data: `{"displayName":"LG TV"}`.
+     * Next remove `IdentifierCashe.xxx` file with same name as `AccessoryInfo.xxx`.
+     * Restart Homebridge and try add it to the HomeKit app again.
 
 ### Adding to HomeKit
 * Each accessory needs to be manually paired. 
